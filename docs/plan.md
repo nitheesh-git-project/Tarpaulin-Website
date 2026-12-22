@@ -54,6 +54,7 @@ Agreed with the owner on 22 December 2026. Items under "Still open" are not deci
 - Shopify store and Shiprocket account (not created yet)
 - Product list: size, GSM or thickness, colour, retail price, packed weight and size
 - Product and shop photos, logo
+- Folded tarpaulin photos (blue, yellow, black). The ones in the design are samples from the web, for the private design only. Before launch, replace them with our own photos, or get written permission from whoever owns them
 - Country of origin for each product
 - Tax rate for each product, from the accountant
 - Grievance contact: name, phone, email
