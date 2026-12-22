@@ -10,6 +10,9 @@ Shopify store for a family shop. Follow this file in every phase.
 - LD sheet photos must look smooth and plain, no creases or texture.
 - Car covers: we do not sell the thick quilted or soft-lined kind. Do not show or mention it.
 - Car covers come in military pattern and grey only. Never show blue or yellow ones.
+- Car cover types sold: light dust cover, everyday outdoor cover, coated rain cover.
+- Pond liners are thick tarpaulins (HDPE woven and coated), not plastic film. Describe them by GSM and say it is a thick tarpaulin.
+- LD sheet and pond liner photos must be real ones too, with small touch-ups at most.
 - Tarpaulins come in black, yellow and blue only. Use real photos of them, never computer-made ones. Small touch-ups are fine.
 - Every photo must focus on the product and look new, never on the truck, animal or field around it.
 - Confirmed by the owner: silage bags come with a plastic liner inside. All tarpaulins have metal eyelets. LD sheets are plain with no rings or eyelets on the border. Nursery bags have drain holes.
