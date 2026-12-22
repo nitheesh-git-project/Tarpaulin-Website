@@ -54,7 +54,7 @@ Agreed with the owner on 22 December 2026. Items under "Still open" are not deci
 - Shopify store and Shiprocket account (not created yet)
 - Product list: size, GSM or thickness, colour, retail price, packed weight and size
 - Product and shop photos, logo
-- Folded tarpaulin photos (blue, yellow, black) and shade net photos (green: roll, folded, partly opened, layers up close; black: roll, folded), rope photos (yellow and black) and pond liner photos (folded sheets, black and blue ponds; some look computer-made, so real ones are needed) and silage bag photos (white with loops, black with yellow cover, inner liner; two had another maker's printing removed, so they must never go on the live store). The ones in the design are samples from the web, for the private design only. Before launch, replace them with our own photos, or get written permission from whoever owns them
+- Folded tarpaulin photos (blue, yellow, black) and shade net photos (green: roll, folded, partly opened, layers up close; black: roll, folded), rope photos (yellow and black) and pond liner photos (folded sheets, black and blue ponds; some look computer-made, so real ones are needed) and silage bag photos (white with loops, black with yellow cover, inner liner; two had another maker's printing removed, so they must never go on the live store) and LD sheet roll photos (one had a tear line touched out). The ones in the design are samples from the web, for the private design only. Before launch, replace them with our own photos, or get written permission from whoever owns them
 - Country of origin for each product
 - Tax rate for each product, from the accountant
 - Grievance contact: name, phone, email
