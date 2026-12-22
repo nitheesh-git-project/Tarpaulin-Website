@@ -1,0 +1,33 @@
+# Sri Balaji Tarpaulins: Shopify store
+
+Shopify store for a family shop. Follow this file in every phase.
+
+## Shop
+
+- Name: Sri Balaji Tarpaulins (SBT), Hassan, Karnataka. About 25 years in business.
+- Products: HDPE tarpaulins, shade nets, ropes, pond liners.
+- Customers: farmers, transporters, builders, households, retailers.
+- Phone/WhatsApp: +91 96869 21295
+- Hours: Mon-Sat 9am-8pm, Sun 9am-3pm
+- Address: MISSING
+- Store: MISSING (`[name].myshopify.com`)
+- Brand colours: MISSING
+
+For anything marked MISSING, ask the owner. Do not guess. Fill it in here once given.
+
+## Goals
+
+1. Main: wholesale quote requests and repeat orders.
+2. Retail: online sales at visible prices.
+
+## Rules
+
+- Shopify Basic plan, Dawn theme, Shopify CLI, private GitHub repo.
+- Mobile first, fast, simple, large text and buttons.
+- English and Kannada. Keep all text in locale files.
+- Never show wholesale prices.
+- Never invent reviews, certifications, stock or product details. List what's missing.
+- Ask before adding a paid app.
+- Never ask for or store passwords or keys in code.
+- Work on an unpublished theme. Never publish without the owner's approval.
+- Do only the phase given. At the end, say what's done, what to check and what is needed from the owner. Then stop.
