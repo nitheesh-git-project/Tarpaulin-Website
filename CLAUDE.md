@@ -5,7 +5,7 @@ Shopify store for a family shop. Follow this file in every phase.
 ## Shop
 
 - Name: Sri Balaji Tarpaulins (SBT), Hassan, Karnataka. About 25 years in business.
-- Products: HDPE tarpaulins, shade nets, ropes, pond liners.
+- Products: HDPE tarpaulins, shade nets, ropes, pond liners, silage bags.
 - Customers: farmers, transporters, builders, households, retailers.
 - Phone/WhatsApp: +91 96869 21295
 - Hours: Mon-Sat 9am-8pm, Sun 9am-3pm

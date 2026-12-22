@@ -20,7 +20,7 @@ Agreed with the owner on 22 December 2026. Items under "Still open" are not deci
 ## Pages and menu
 
 - Main menu: Home, Products, Get Wholesale Quote, About, Contact, Kannada/English switch
-- Products: Tarpaulins, Shade Nets, Ropes, Pond Liners
+- Products: Tarpaulins, Shade Nets, Ropes, Pond Liners, Silage Bags
 - Shopping pages: product, search, cart, checkout, account
 - Footer: Delivery, Returns, Size Guide, FAQ, Track Order, Privacy, Terms, Grievance Contact
 - Every page: Call and WhatsApp buttons
