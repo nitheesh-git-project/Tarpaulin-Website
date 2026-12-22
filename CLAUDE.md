@@ -16,6 +16,7 @@ Shopify store for a family shop. Follow this file in every phase.
 - LD sheet and pond liner photos must be real ones too, with small touch-ups at most.
 - Tarpaulins come in black, yellow and blue only. Use real photos of them, never computer-made ones. Small touch-ups are fine.
 - Every photo must focus on the product and look new, never on the truck, animal or field around it.
+- Product pages lead with a clean photo: the real product on a plain, light background. Photos of it in use come after.
 - Confirmed by the owner: silage bags come with a plastic liner inside. All tarpaulins have metal eyelets. LD sheets are plain with no rings or eyelets on the border. Nursery bags have drain holes.
 - Customers: farmers, transporters, builders, households, retailers.
 - Phone/WhatsApp: +91 96869 21295
