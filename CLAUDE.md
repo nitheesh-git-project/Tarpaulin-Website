@@ -11,6 +11,7 @@ Shopify store for a family shop. Follow this file in every phase.
 - Car covers: we do not sell the thick quilted or soft-lined kind. Do not show or mention it.
 - Car covers come in military pattern and grey only. Never show blue or yellow ones.
 - Car cover types sold: light dust cover, everyday outdoor cover, coated rain cover.
+- Tarpaulin GSM and uses, given by the owner (400 GSM is the maximum, do not change or add ranges): 120-150 home, godown sacks, short jobs. 150-200 grain and crops, house roof or shed in the monsoon, building sites. 200-300 small goods vehicles. 300-400 lorry loads and farm ponds.
 - Pond liners are thick tarpaulins (HDPE woven and coated), not plastic film. Describe them by GSM and say it is a thick tarpaulin.
 - LD sheet and pond liner photos must be real ones too, with small touch-ups at most.
 - Tarpaulins come in black, yellow and blue only. Use real photos of them, never computer-made ones. Small touch-ups are fine.
