@@ -9,8 +9,8 @@ Shopify store for a family shop. Follow this file in every phase.
 - Customers: farmers, transporters, builders, households, retailers.
 - Phone/WhatsApp: +91 96869 21295
 - Hours: Mon-Sat 9am-8pm, Sun 9am-3pm
-- Address: MISSING
-- Store: MISSING (`[name].myshopify.com`)
+- Address: National Complex, Basavanna Circle, B.M. Road, Hassan - 573 201
+- Store: SBTHassan (`sbthassan.myshopify.com`)
 - Brand colours: MISSING
 
 For anything marked MISSING, ask the owner. Do not guess. Fill it in here once given.
@@ -22,7 +22,7 @@ For anything marked MISSING, ask the owner. Do not guess. Fill it in here once g
 
 ## Rules
 
-- Shopify Basic plan, Dawn theme, Shopify CLI, private GitHub repo.
+- Shopify Basic plan, Dawn theme, Shopify CLI, private GitHub repo (owner is fine with it being public for now).
 - Mobile first, fast, simple, large text and buttons.
 - English and Kannada. Keep all text in locale files.
 - Never show wholesale prices.
