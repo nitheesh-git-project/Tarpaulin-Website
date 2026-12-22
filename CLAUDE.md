@@ -9,6 +9,8 @@ Shopify store for a family shop. Follow this file in every phase.
 - Looks (for photos): shade nets are green only. Ropes are mostly yellow and black, some white. Silage bags are white woven jumbo bags with blue loops. LD sheets are plain rolls, blue and black (also clear). Show the rolls and the opened sheet. Fence nets are knotted blue nylon rope nets (goats, chicken, pigeons). Nursery bags are black, small to large.
 - LD sheet photos must look smooth and plain, no creases or texture.
 - Car covers: we do not sell the thick quilted or soft-lined kind. Do not show or mention it.
+- Car covers come in military pattern and grey only. Never show blue or yellow ones.
+- Tarpaulins come in black, yellow and blue only. Use real photos of them, never computer-made ones. Small touch-ups are fine.
 - Every photo must focus on the product and look new, never on the truck, animal or field around it.
 - Confirmed by the owner: silage bags come with a plastic liner inside. All tarpaulins have metal eyelets. LD sheets are plain with no rings or eyelets on the border. Nursery bags have drain holes.
 - Customers: farmers, transporters, builders, households, retailers.
