@@ -16,11 +16,13 @@ Agreed with the owner on 22 December 2026. Items under "Still open" are not deci
 | Returns | Damaged, faulty or wrong items only: replace or refund |
 | Brand colours | Blue and yellow. Exact shades not set. |
 | Usual packed retail order | 5 to 10 kg |
+| Homepage design | Design 3, "What do you need to protect?" |
+| Product page layout | Buy area at the top with the common questions answered there. All details below it. |
 
 ## Pages and menu
 
 - Main menu: Home, Products, Get Wholesale Quote, About, Contact, Kannada/English switch
-- Products: Tarpaulins, Shade Nets, Ropes, Pond Liners, Silage Bags, Car Covers, LD Sheets, Plastic Fence Nets
+- Products: Tarpaulins, Shade Nets, Ropes, Pond Liners, Silage Bags, Car Covers, LD Sheets, Fence Nets, Nursery Bags
 - Shopping pages: product, search, cart, checkout, account
 - Footer: Delivery, Returns, Size Guide, FAQ, Track Order, Privacy, Terms, Grievance Contact
 - Every page: Call and WhatsApp buttons
@@ -39,7 +41,13 @@ Agreed with the owner on 22 December 2026. Items under "Still open" are not deci
 - Near Hassan: Shopify local delivery with a PIN code list.
 - Orders over the weight limit go to a quote.
 
+## Later phase
+
+- A simple system for the owner to update types, sizes, colours and prices without touching code
+
 ## Still open
+
+- Owner's approval of the product page design
 
 - Minimum order for free delivery and the weight limit (needs real Shiprocket rates)
 - Delivery fee amounts for orders below the free delivery minimum

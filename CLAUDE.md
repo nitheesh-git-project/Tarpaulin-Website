@@ -5,7 +5,8 @@ Shopify store for a family shop. Follow this file in every phase.
 ## Shop
 
 - Name: Sri Balaji Tarpaulins (SBT), Hassan, Karnataka. About 25 years in business.
-- Products: HDPE tarpaulins, shade nets, ropes, pond liners, silage bags, car covers, LD (LDPE) plastic sheets, plastic fence nets.
+- Products: HDPE tarpaulins, shade nets, ropes, pond liners, silage bags, car covers, LD (LDPE) plastic sheets, fence nets, nursery bags.
+- Looks (for photos): shade nets are green only. Ropes are mostly yellow and black, some white. Silage bags are white woven jumbo bags with blue loops. LD sheets are plain rolls, black or clear. Fence nets are knotted blue nylon rope nets (goats, chicken, pigeons). Nursery bags are black, small to large.
 - Customers: farmers, transporters, builders, households, retailers.
 - Phone/WhatsApp: +91 96869 21295
 - Hours: Mon-Sat 9am-8pm, Sun 9am-3pm
