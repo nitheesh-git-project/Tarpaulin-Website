@@ -35,7 +35,7 @@ For anything marked MISSING, ask the owner. Do not guess. Fill it in here once g
 
 ## Rules
 
-- Build only with Shopify Basic plan features. The owner chose the Advanced plan for the 3-month ₹20 offer and will switch to Basic by 15 March 2027, before the offer ends on 26 March 2027.
+- Build only with Shopify Basic plan features. The owner chose the Advanced plan for the 3-month ₹20 offer and will switch to Basic by 21 March 2027, before the offer ends on 26 March 2027.
 - Dawn theme, Shopify CLI, private GitHub repo (owner is fine with it being public for now).
 - Mobile first, fast, simple, large text and buttons.
 - English and Kannada. Keep all text in locale files.
