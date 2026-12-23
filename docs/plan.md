@@ -16,7 +16,7 @@ Agreed with the owner on 22 December 2026. Items under "Still open" are not deci
 | Returns | Damaged, faulty or wrong items only: replace or refund |
 | Brand colours | Blue and yellow. Exact shades not set. |
 | Usual packed retail order | 5 to 10 kg |
-| Homepage design | Design 3, "What do you need to protect?" |
+| Homepage design | Design 4, "The product wall". Its blue header with search, language and cart is used on every page. |
 | Product page layout | Buy area at the top with the common questions answered there. All details below it. |
 
 ## Pages and menu
