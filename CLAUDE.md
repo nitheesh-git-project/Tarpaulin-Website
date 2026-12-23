@@ -22,7 +22,7 @@ Shopify store for a family shop. Follow this file in every phase.
 - Phone/WhatsApp: +91 96869 21295
 - Hours: Mon-Sat 9am-8pm, Sun 9am-3pm
 - Address: National Complex, Basavanna Circle, B.M. Road, Hassan - 573 201
-- Store: NOT CREATED YET. Preferred name: SBTHassan. Confirm the exact `.myshopify.com` address once created.
+- Store: SBTHassan, `sz7vup-ey.myshopify.com` (created 23 December 2026). It is separate from the owner's other store, which must not be changed for this project.
 - Brand colours: blue and yellow (exact shades MISSING)
 - Agreed plan and open items: `docs/plan.md`
 

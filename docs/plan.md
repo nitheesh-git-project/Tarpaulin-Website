@@ -51,7 +51,7 @@ Agreed with the owner on 22 December 2026. Items under "Still open" are not deci
 
 - Minimum order for free delivery and the weight limit (needs real Shiprocket rates)
 - Delivery fee amounts for orders below the free delivery minimum
-- Shopify store and Shiprocket account (not created yet)
+- Shiprocket account (not created yet). The Shopify store is created: SBTHassan
 - Product list: size, GSM or thickness, colour, retail price, packed weight and size
 - Product and shop photos, logo
 - Folded tarpaulin photos (blue, yellow, black) and shade net photos (green: roll, folded, partly opened, layers up close; black: roll, folded), rope photos (yellow and black) and pond liner photos (folded sheets, black and blue ponds; some look computer-made, so real ones are needed) and silage bag photos (white with loops, black with yellow cover, inner liner; two had another maker's printing removed, so they must never go on the live store) and LD sheet roll photos (one had a tear line touched out) and fence net photos (one came from an online listing with the listing number cropped out, so it must never go on the live store) and nursery bag photos (one had another seller's logo removed, three are cropped from another seller's poster, and the garden table one was marked as AI assisted, so none of these may go on the live store). The ones in the design are samples from the web, for the private design only. Before launch, replace them with our own photos, or get written permission from whoever owns them
