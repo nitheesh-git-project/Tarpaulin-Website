@@ -23,7 +23,8 @@ Shopify store for a family shop. Follow this file in every phase.
 - Hours: Mon-Sat 9am-8pm, Sun 9am-3pm
 - Address: National Complex, Basavanna Circle, B.M. Road, Hassan - 573 201
 - Store: SBTHassan, `sz7vup-ey.myshopify.com` (created 23 December 2026). It is separate from the owner's other store, which must not be changed for this project.
-- Brand colours: blue and yellow (exact shades MISSING)
+- Brand colours: blue `#0B4DA2` and yellow `#FFC61A`, as used in the logo
+- Logo: `docs/brand/sbt-logo.png`, approved by the owner on 26 December 2026. Use it on the website and social pages
 - Agreed plan and open items: `docs/plan.md`
 
 For anything marked MISSING, ask the owner. Do not guess. Fill it in here once given.
