@@ -1,0 +1,9 @@
+{%- comment -%} Link for every "Get wholesale quote" button. WhatsApp until a quote page is set. {%- endcomment -%}
+{%- liquid
+  if settings.sbt_quote_url != blank
+    echo settings.sbt_quote_url
+  else
+    assign message = 'sbt.actions.quote_message' | t | url_encode
+    echo 'https://wa.me/' | append: settings.sbt_whatsapp | append: '?text=' | append: message
+  endif
+-%}

@@ -1466,5 +1466,13 @@
         "label": "t:settings_schema.customer_accounts.settings.customer_account_menu.label"
       }
     ]
+  },
+  {
+    "name": "SBT shop",
+    "settings": [
+      { "type": "text", "id": "sbt_phone", "label": "Phone number", "default": "+91 96869 21295" },
+      { "type": "text", "id": "sbt_whatsapp", "label": "WhatsApp number, digits only with 91", "default": "919686921295" },
+      { "type": "url", "id": "sbt_quote_url", "label": "Wholesale quote page (empty opens WhatsApp)" }
+    ]
   }
 ]

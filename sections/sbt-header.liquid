@@ -1,0 +1,66 @@
+{%- capture quote_url -%}{% render 'sbt-quote-url' %}{%- endcapture -%}
+<div class="sbt sbt-strip">
+  <div class="sbt-wrap">
+    <span>{{ 'sbt.header.family' | t }}</span>
+    <nav class="sbt-desk" aria-label="{{ 'sbt.header.main_menu' | t }}">
+      <a href="{{ routes.root_url }}#products">{{ 'sbt.header.products' | t }}</a>
+      <a href="{{ quote_url }}">{{ 'sbt.header.wholesale' | t }}</a>
+      <a href="{{ routes.root_url }}#visit">{{ 'sbt.header.visit' | t }}</a>
+    </nav>
+  </div>
+</div>
+
+<header class="sbt sbt-header">
+  <div class="sbt-wrap">
+    <a class="sbt-brand" href="{{ routes.root_url }}">
+      <img src="{{ 'sbt-logo.png' | asset_url }}" alt="" width="60" height="52">
+      <span>{{ 'sbt.header.name' | t }}</span>
+    </a>
+
+    <form class="sbt-search" action="{{ routes.search_url }}" method="get" role="search">
+      <label class="visually-hidden" for="sbt-q">{{ 'sbt.header.find' | t }}</label>
+      <input id="sbt-q" type="search" name="q" value="{{ search.terms | escape }}" placeholder="{{ 'sbt.header.find' | t }}">
+      <input type="hidden" name="type" value="product">
+      <input type="hidden" name="options[prefix]" value="last">
+      <button type="submit">{{ 'sbt.header.search' | t }}</button>
+    </form>
+
+    <div class="sbt-tools">
+      <div class="sbt-desk">{% render 'sbt-language', id: 'sbt-lang-desk' %}</div>
+      {%- if shop.customer_accounts_enabled -%}
+        <a class="sbt-desk sbt-tool" href="{{ routes.account_url }}">{{ 'sbt.header.account' | t }}</a>
+      {%- endif -%}
+      <a class="sbt-tool sbt-cart" href="{{ routes.cart_url }}">
+        <span>{{ 'sbt.header.cart' | t }}</span>
+        <span id="cart-icon-bubble">
+          {%- if cart.item_count > 0 -%}<span class="cart-count-bubble"><span>{{ cart.item_count }}</span></span>{%- endif -%}
+        </span>
+      </a>
+      <details class="sbt-menu sbt-phone">
+        <summary class="sbt-tool">{{ 'sbt.header.menu' | t }}</summary>
+        <nav aria-label="{{ 'sbt.header.main_menu' | t }}">
+          <a href="{{ routes.root_url }}">{{ 'sbt.header.home' | t }}</a>
+          <a href="{{ routes.root_url }}#products">{{ 'sbt.header.products' | t }}</a>
+          {%- for link in section.settings.products_menu.links -%}
+            <a class="sbt-sub" href="{{ link.url }}">{{ link.title | escape }}</a>
+          {%- endfor -%}
+          <a href="{{ quote_url }}">{{ 'sbt.header.wholesale' | t }}</a>
+          <a href="{{ routes.root_url }}#visit">{{ 'sbt.header.visit' | t }}</a>
+          {%- if shop.customer_accounts_enabled -%}
+            <a href="{{ routes.account_url }}">{{ 'sbt.header.account' | t }}</a>
+          {%- endif -%}
+          {% render 'sbt-language', id: 'sbt-lang-phone' %}
+        </nav>
+      </details>
+    </div>
+  </div>
+</header>
+
+{% schema %}
+{
+  "name": "SBT header",
+  "settings": [
+    { "type": "link_list", "id": "products_menu", "label": "Products shown in the phone menu" }
+  ]
+}
+{% endschema %}

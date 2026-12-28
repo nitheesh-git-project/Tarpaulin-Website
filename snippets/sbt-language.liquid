@@ -1,0 +1,10 @@
+{%- comment -%} Shows only when more than one language is published. Pass id. {%- endcomment -%}
+{%- if shop.published_locales.size > 1 -%}
+  {%- form 'localization', id: id, class: 'sbt-lang', aria-label: 'Language' -%}
+    {%- for locale in shop.published_locales -%}
+      <button type="submit" name="locale_code" value="{{ locale.iso_code }}" lang="{{ locale.iso_code }}" aria-pressed="{% if locale.iso_code == request.locale.iso_code %}true{% else %}false{% endif %}">
+        {{- locale.endonym_name | capitalize -}}
+      </button>
+    {%- endfor -%}
+  {%- endform -%}
+{%- endif -%}

@@ -1,0 +1,135 @@
+/* Sri Balaji Tarpaulins: approved design "The product wall" */
+:root { --sbt-blue: #0b4da2; --sbt-navy: #0a2a54; --sbt-yellow: #ffc61a; --sbt-ink: #17263d; }
+.sbt { font-family: 'Noto Sans', 'Noto Sans Kannada', system-ui, sans-serif; font-size: 18px; line-height: 1.5; letter-spacing: normal; color: var(--sbt-ink); }
+.sbt h1, .sbt h2, .sbt p, .sbt ul, .sbt ol { margin: 0; font-family: inherit; color: inherit; letter-spacing: normal; }
+.sbt ul, .sbt ol { padding: 0; list-style: none; }
+.sbt a:focus-visible, .sbt button:focus-visible, .sbt input:focus-visible, .sbt summary:focus-visible { outline: 3px solid #ff7a00; outline-offset: 2px; box-shadow: none; }
+.sbt-wrap { max-width: 1240px; margin: 0 auto; padding-left: max(16px, 3vw); padding-right: max(16px, 3vw); }
+.sbt-phone { display: none; }
+
+.sbt-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 54px; padding: 6px 26px; border-radius: 8px; font-size: 19px; font-weight: 700; line-height: 1.2; text-align: center; text-decoration: none; }
+.sbt-btn-yellow { background: var(--sbt-yellow); color: var(--sbt-navy); }
+.sbt-btn-navy { background: var(--sbt-navy); color: #fff; }
+.sbt-btn-blue { background: var(--sbt-blue); color: #fff; }
+.sbt-btn-white { background: #fff; color: var(--sbt-navy); }
+
+/* header */
+.sbt-strip { background: var(--sbt-navy); color: #fff; font-size: 16px; line-height: 1.3; }
+.sbt-strip .sbt-wrap { display: flex; align-items: center; justify-content: space-between; gap: 4px 28px; min-height: 38px; }
+.sbt-strip nav { display: flex; gap: 28px; }
+.sbt-strip a { color: #fff; text-decoration: none; font-size: 17px; font-weight: 600; padding: 10px 0; }
+.sbt-strip a:hover { text-decoration: underline; text-underline-offset: 5px; }
+.sbt-header { background: var(--sbt-blue); color: #fff; }
+.sbt-header .sbt-wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 22px; padding-top: 10px; padding-bottom: 10px; }
+.sbt-brand { display: flex; align-items: center; gap: 10px; color: #fff; text-decoration: none; font-size: 23px; font-weight: 700; line-height: 1.15; }
+.sbt-brand img { width: 60px; height: 52px; flex: none; }
+.sbt-search { display: flex; flex: 1 1 220px; max-width: 430px; margin: 0; background: #fff; border-radius: 8px; overflow: hidden; }
+.sbt-search input { flex: 1; min-width: 0; height: 50px; border: 0; padding: 0 14px; font: inherit; color: var(--sbt-ink); background: #fff; }
+.sbt-search button { border: 0; padding: 0 14px; font: inherit; font-size: 16px; font-weight: 700; color: var(--sbt-blue); background: #fff; cursor: pointer; }
+.sbt-tools { display: flex; align-items: center; gap: 10px; }
+.sbt-tool { display: inline-flex; align-items: center; gap: 6px; min-height: 48px; padding: 0 12px; border: 1.5px solid #fff; border-radius: 8px; color: #fff; font-size: 17px; font-weight: 700; text-decoration: none; cursor: pointer; list-style: none; }
+.sbt-menu summary::-webkit-details-marker { display: none; }
+.sbt-cart #cart-icon-bubble { position: static; display: inline-flex; }
+.sbt-cart .cart-count-bubble { position: static; display: inline-flex; align-items: center; justify-content: center; min-width: 24px; height: 24px; border-radius: 12px; background: var(--sbt-yellow); color: var(--sbt-navy); font-size: 14px; }
+.sbt-cart svg { display: none; }
+.sbt-lang { display: inline-flex; gap: 2px; padding: 2px; margin: 0; border: 1.5px solid #fff; border-radius: 8px; }
+.sbt-lang button { min-height: 44px; padding: 0 14px; border: 0; border-radius: 6px; font: inherit; font-size: 16px; font-weight: 700; cursor: pointer; background: transparent; color: #fff; }
+.sbt-lang button[aria-pressed='true'] { background: #fff; color: var(--sbt-blue); }
+
+/* homepage */
+.sbt-hero { padding-top: 30px; padding-bottom: 44px; }
+.sbt-hero-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 18px 40px; margin-bottom: 24px; }
+.sbt-hero-head > div { flex: 1 1 480px; }
+.sbt h1 { font-size: clamp(32px, 3.9vw, 50px); line-height: 1.1; font-weight: 700; }
+.sbt h2 { font-size: clamp(28px, 2.8vw, 40px); line-height: 1.15; font-weight: 700; }
+.sbt-hero-head p { font-size: 20px; margin-top: 10px; }
+.sbt-wall { display: grid; gap: 14px; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-auto-rows: 230px; }
+.sbt-wall-nine { grid-template-columns: 1.25fr 1fr 1fr; grid-template-rows: repeat(4, 230px); grid-template-areas: 'a b c' 'a d e' 'f g h' 'f i i'; }
+.sbt-wall-nine > :nth-child(1) { grid-area: a; } .sbt-wall-nine > :nth-child(2) { grid-area: b; } .sbt-wall-nine > :nth-child(3) { grid-area: c; }
+.sbt-wall-nine > :nth-child(4) { grid-area: d; } .sbt-wall-nine > :nth-child(5) { grid-area: e; } .sbt-wall-nine > :nth-child(6) { grid-area: f; }
+.sbt-wall-nine > :nth-child(7) { grid-area: g; } .sbt-wall-nine > :nth-child(8) { grid-area: h; } .sbt-wall-nine > :nth-child(9) { grid-area: i; }
+.sbt-tile { position: relative; display: block; min-height: 0; overflow: hidden; border-radius: 8px; color: var(--sbt-navy); text-decoration: none; background: #dce8f7; }
+.sbt-tile img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 0; }
+.sbt-nophoto { display: block; width: 100%; height: 100%; background: #dce8f7; }
+.sbt-label { position: absolute; left: 12px; right: 12px; bottom: 12px; display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0 14px; padding: 10px 16px; border-radius: 7px; background: #fff; }
+.sbt-label strong { font-size: 22px; line-height: 1.3; }
+.sbt-wall-nine > :first-child .sbt-label strong { font-size: 28px; }
+.sbt-label span { font-size: 17px; font-weight: 600; color: var(--sbt-blue); }
+.sbt-tile:hover strong, .sbt-card:hover .sbt-card-name { text-decoration: underline; text-underline-offset: 4px; }
+
+.sbt-band { background: var(--sbt-blue); color: #fff; }
+.sbt .sbt-band ul { display: flex; flex-wrap: wrap; gap: 22px 32px; padding-top: 30px; padding-bottom: 32px; }
+.sbt-band li { flex: 1 1 220px; border-left: 5px solid var(--sbt-yellow); padding-left: 14px; }
+.sbt-band strong { display: block; font-size: 20px; line-height: 1.25; }
+.sbt-band span { display: block; font-size: 17px; line-height: 1.4; margin-top: 3px; }
+
+.sbt-range { padding-top: 56px; padding-bottom: 60px; scroll-margin-top: 16px; }
+.sbt .sbt-range h2 { margin-bottom: 22px; }
+.sbt .sbt-range ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.sbt-range li { display: flex; min-width: 0; }
+.sbt-card { display: flex; flex: 1; flex-direction: column; overflow: hidden; border: 1.5px solid #b9c9df; border-radius: 8px; background: #fff; color: var(--sbt-ink); text-decoration: none; }
+.sbt-card-photo { display: block; aspect-ratio: 4 / 3; }
+.sbt-card-photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.sbt-card-text { display: flex; flex: 1; flex-direction: column; gap: 4px; padding: 16px 18px 18px; font-size: 17px; line-height: 1.45; }
+.sbt-card-name { font-size: 21px; line-height: 1.3; }
+.sbt-price { margin-top: auto; padding-top: 8px; font-size: 22px; }
+.sbt-card-text .sbt-btn { margin-top: 10px; font-size: 18px; }
+
+.sbt-bulk { background: var(--sbt-yellow); }
+.sbt-bulk .sbt-wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 30px 60px; padding-top: 52px; padding-bottom: 56px; }
+.sbt-bulk .sbt-wrap > div:first-child { flex: 1 1 320px; display: flex; flex-direction: column; align-items: flex-start; gap: 16px; }
+.sbt-bulk p { font-size: 20px; }
+.sbt-buttons { display: flex; flex-wrap: wrap; gap: 12px; }
+.sbt .sbt-bulk ol { flex: 1.1 1 320px; display: flex; flex-direction: column; gap: 16px; counter-reset: step; }
+.sbt-bulk li { display: flex; align-items: center; gap: 14px; font-size: 20px; line-height: 1.35; counter-increment: step; }
+.sbt-bulk li::before { content: counter(step); flex: none; display: flex; align-items: center; justify-content: center; width: 38px; height: 38px; border-radius: 50%; background: var(--sbt-navy); color: #fff; font-weight: 800; }
+
+.sbt-visit { display: flex; flex-wrap: wrap; align-items: center; gap: 36px; padding-top: 56px; padding-bottom: 60px; }
+.sbt-visit-photo { flex: 1.2 1 320px; }
+.sbt-visit-photo img { display: block; width: 100%; height: auto; border-radius: 6px; }
+.sbt-visit-text { flex: 1 1 300px; display: flex; flex-direction: column; align-items: flex-start; gap: 12px; font-size: 19px; }
+
+.sbt-footer { background: var(--sbt-navy); color: #fff; }
+.sbt-footer .sbt-wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 14px 48px; padding-top: 36px; padding-bottom: 36px; font-size: 17px; }
+.sbt-footer strong { font-size: 20px; }
+.sbt-footer a { color: #fff; }
+.sbt-footer nav { flex: 1 1 100%; display: flex; flex-wrap: wrap; gap: 8px 24px; }
+.sbt-bar { display: none; }
+
+@media screen and (max-width: 749px) {
+  .sbt-desk { display: none !important; }
+  .sbt-phone { display: block; }
+  .sbt-brand { flex: 1 1 0; font-size: 19px; }
+  .sbt-brand img { width: 46px; height: 40px; }
+  .sbt-tools { gap: 8px; }
+  .sbt-tool { padding: 0 10px; font-size: 16px; }
+  .sbt-search { order: 3; flex-basis: 100%; max-width: none; }
+  .sbt-header { position: relative; }
+  .sbt-menu nav { position: absolute; z-index: 20; top: 100%; left: 0; right: 0; display: flex; flex-direction: column; padding: 4px 20px 18px; background: #fff; border-bottom: 3px solid var(--sbt-navy); }
+  .sbt-menu nav > a { display: flex; align-items: center; min-height: 54px; border-top: 1px solid #d5dde7; color: var(--sbt-ink); font-size: 19px; font-weight: 700; text-decoration: none; }
+  .sbt-menu nav > a.sbt-sub { min-height: 48px; padding-left: 18px; font-weight: 600; font-size: 17px; }
+  .sbt-menu .sbt-lang { align-self: flex-start; margin-top: 12px; border-color: var(--sbt-blue); }
+  .sbt-menu .sbt-lang button { color: var(--sbt-blue); }
+  .sbt-menu .sbt-lang button[aria-pressed='true'] { background: var(--sbt-blue); color: #fff; }
+  .sbt-hero { padding-top: 20px; padding-bottom: 28px; }
+  .sbt-wall, .sbt-wall-nine { gap: 10px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .sbt-wall-nine { grid-template-rows: 230px repeat(4, 186px); grid-template-areas: 'a a' 'b c' 'd e' 'f g' 'h i'; }
+  .sbt-wall { grid-auto-rows: 186px; }
+  .sbt-label { left: 7px; right: 7px; bottom: 7px; padding: 6px 10px; }
+  .sbt-label strong { font-size: 18px; line-height: 1.25; }
+  .sbt-wall-nine > :first-child .sbt-label strong { font-size: 24px; }
+  .sbt-label span { font-size: 16px; }
+  .sbt .sbt-range ul { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .sbt-card { flex-direction: row; }
+  .sbt-card-photo { flex: none; width: 128px; aspect-ratio: auto; background: #f2f3f5; }
+  .sbt-card-photo img { object-fit: contain; }
+  .sbt-card-text { gap: 2px; padding: 12px 14px; font-size: 16px; line-height: 1.35; }
+  .sbt-card-name { font-size: 19px; }
+  .sbt-price { font-size: 18px; padding-top: 4px; color: var(--sbt-blue); }
+  .sbt-bar { display: flex; position: fixed; z-index: 10; left: 0; right: 0; bottom: 0; border-top: 2px solid #fff; }
+  .sbt-bar a { flex: 1 1 0; display: flex; align-items: center; justify-content: center; min-height: 56px; padding: 4px 6px; font-size: 17px; font-weight: 700; line-height: 1.15; text-align: center; text-decoration: none; }
+  .sbt-bar-call { background: var(--sbt-navy); color: #fff; }
+  .sbt-bar-wa { background: #0b7a3e; color: #fff; }
+  .sbt-bar-quote { background: var(--sbt-yellow); color: var(--sbt-navy); }
+  body { padding-bottom: 58px; }
+}

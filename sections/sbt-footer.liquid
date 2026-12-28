@@ -1,0 +1,31 @@
+{%- capture quote_url -%}{% render 'sbt-quote-url' %}{%- endcapture -%}
+<footer class="sbt sbt-footer">
+  <div class="sbt-wrap">
+    <strong>{{ 'sbt.header.name' | t }}</strong>
+    <span>{{ 'sbt.shop.address' | t }}</span>
+    <a href="tel:{{ settings.sbt_phone | remove: ' ' }}">{{ settings.sbt_phone }}</a>
+    {%- if section.settings.menu.links.size > 0 or shop.policies.size > 0 -%}
+      <nav aria-label="{{ 'sbt.shop.policies' | t }}">
+        {%- for link in section.settings.menu.links -%}
+          <a href="{{ link.url }}">{{ link.title | escape }}</a>
+        {%- endfor -%}
+        {%- for policy in shop.policies -%}
+          <a href="{{ policy.url }}">{{ policy.title | escape }}</a>
+        {%- endfor -%}
+      </nav>
+    {%- endif -%}
+  </div>
+</footer>
+
+<div class="sbt sbt-bar">
+  <a class="sbt-bar-call" href="tel:{{ settings.sbt_phone | remove: ' ' }}">{{ 'sbt.actions.call' | t }}</a>
+  <a class="sbt-bar-wa" href="https://wa.me/{{ settings.sbt_whatsapp }}">{{ 'sbt.actions.whatsapp' | t }}</a>
+  <a class="sbt-bar-quote" href="{{ quote_url }}">{{ 'sbt.actions.quote_short' | t }}</a>
+</div>
+
+{% schema %}
+{
+  "name": "SBT footer",
+  "settings": [{ "type": "link_list", "id": "menu", "label": "Footer menu (delivery, returns, FAQ and so on)" }]
+}
+{% endschema %}

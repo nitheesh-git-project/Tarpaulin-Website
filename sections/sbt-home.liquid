@@ -1,0 +1,121 @@
+{%- capture quote_url -%}{% render 'sbt-quote-url' %}{%- endcapture -%}
+{%- assign count = section.blocks.size -%}
+<div class="sbt">
+  <div class="sbt-wrap sbt-hero">
+    <div class="sbt-hero-head">
+      <div>
+        <h1>{{ 'sbt.home.heading' | t }}</h1>
+        <p>{{ 'sbt.home.subheading' | t }}</p>
+      </div>
+      <a class="sbt-btn sbt-btn-yellow" href="{{ quote_url }}">{{ 'sbt.actions.quote' | t }}</a>
+    </div>
+
+    <div class="sbt-wall{% if count == 9 %} sbt-wall-nine{% endif %}">
+      {%- for block in section.blocks -%}
+        {%- liquid
+          assign key = 'sbt.products.' | append: block.settings.kind | append: '.name'
+          assign item = block.settings.product
+          assign link = item.url | default: block.settings.collection.url | default: routes.all_products_collection_url
+          assign photo = block.settings.wall_image | default: item.featured_image
+        -%}
+        <a class="sbt-tile" href="{{ link }}" {{ block.shopify_attributes }}>
+          {%- if photo -%}
+            {%- assign eager = 'lazy' -%}
+            {%- if forloop.index <= 3 -%}{%- assign eager = 'eager' -%}{%- endif -%}
+            {{ photo | image_url: width: 1200 | image_tag: widths: '300,450,600,900,1200', sizes: '(max-width: 749px) 100vw, 480px', loading: eager, alt: '' }}
+          {%- else -%}
+            <span class="sbt-nophoto"></span>
+          {%- endif -%}
+          <span class="sbt-label">
+            <strong>{{ key | t }}</strong>
+            {%- if item.price_min > 0 -%}
+              {%- assign price = item.price_min | money -%}
+              <span>{{ 'sbt.home.from_price' | t: price: price }}</span>
+            {%- endif -%}
+          </span>
+        </a>
+      {%- endfor -%}
+    </div>
+  </div>
+
+  <div class="sbt-band">
+    <ul class="sbt-wrap">
+      <li><strong>{{ 'sbt.home.pay' | t }}</strong><span>{{ 'sbt.home.pay_detail' | t }}</span></li>
+      <li><strong>{{ 'sbt.home.south' | t }}</strong><span>{{ 'sbt.home.south_detail' | t }}</span></li>
+      <li><strong>{{ 'sbt.home.returns' | t }}</strong><span>{{ 'sbt.home.returns_detail' | t }}</span></li>
+      <li><strong>{{ 'sbt.home.open' | t }}</strong><span>{{ 'sbt.shop.address_short' | t }}</span></li>
+    </ul>
+  </div>
+
+  <div id="products" class="sbt-wrap sbt-range">
+    <h2>{{ 'sbt.home.everything' | t }}</h2>
+    <ul>
+      {%- for block in section.blocks -%}
+        {%- liquid
+          assign key = 'sbt.products.' | append: block.settings.kind | append: '.name'
+          assign uses = 'sbt.products.' | append: block.settings.kind | append: '.uses'
+          assign item = block.settings.product
+          assign link = item.url | default: block.settings.collection.url | default: routes.all_products_collection_url
+          assign photo = block.settings.card_image | default: item.featured_image
+        -%}
+        <li>
+          <a class="sbt-card" href="{{ link }}">
+            <span class="sbt-card-photo">
+              {%- if photo -%}
+                {{ photo | image_url: width: 900 | image_tag: widths: '200,300,450,600,900', sizes: '(max-width: 749px) 128px, 400px', loading: 'lazy', alt: '' }}
+              {%- else -%}
+                <span class="sbt-nophoto"></span>
+              {%- endif -%}
+            </span>
+            <span class="sbt-card-text">
+              <strong class="sbt-card-name">{{ key | t }}</strong>
+              <span>{{ uses | t }}</span>
+              {%- if item.price_min > 0 -%}
+                {%- assign price = item.price_min | money -%}
+                <strong class="sbt-price">{{ 'sbt.home.from_price' | t: price: price }}</strong>
+              {%- endif -%}
+              <span class="sbt-btn sbt-btn-yellow sbt-desk">{{ 'sbt.actions.buy' | t }}</span>
+            </span>
+          </a>
+        </li>
+      {%- endfor -%}
+    </ul>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "SBT product wall",
+  "max_blocks": 9,
+  "blocks": [
+    {
+      "type": "item",
+      "name": "Product",
+      "settings": [
+        {
+          "type": "select",
+          "id": "kind",
+          "label": "Which product",
+          "default": "tarp",
+          "options": [
+            { "value": "tarp", "label": "Tarpaulins" },
+            { "value": "net", "label": "Shade nets" },
+            { "value": "rope", "label": "Ropes" },
+            { "value": "liner", "label": "Pond liners" },
+            { "value": "silage", "label": "Silage bags" },
+            { "value": "car", "label": "Car covers" },
+            { "value": "ld", "label": "LD sheets" },
+            { "value": "fence", "label": "Fence nets" },
+            { "value": "nbag", "label": "Nursery bags" }
+          ]
+        },
+        { "type": "product", "id": "product", "label": "Product to open (gives the price)" },
+        { "type": "collection", "id": "collection", "label": "Or a collection to open" },
+        { "type": "image_picker", "id": "wall_image", "label": "Big photo (top of page)" },
+        { "type": "image_picker", "id": "card_image", "label": "Clean photo (list below)" }
+      ]
+    }
+  ],
+  "presets": [{ "name": "SBT product wall" }]
+}
+{% endschema %}

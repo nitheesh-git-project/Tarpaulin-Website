@@ -1,0 +1,22 @@
+{%- capture quote_url -%}{% render 'sbt-quote-url' %}{%- endcapture -%}
+<div class="sbt sbt-bulk">
+  <div class="sbt-wrap">
+    <div>
+      <h2>{{ 'sbt.bulk.heading' | t }}</h2>
+      <p>{{ 'sbt.bulk.text' | t }}</p>
+      <div class="sbt-buttons">
+        <a class="sbt-btn sbt-btn-navy" href="{{ quote_url }}">{{ 'sbt.actions.quote' | t }}</a>
+        <a class="sbt-btn sbt-btn-white" href="https://wa.me/{{ settings.sbt_whatsapp }}">{{ 'sbt.actions.whatsapp' | t }}</a>
+      </div>
+    </div>
+    <ol>
+      <li>{{ 'sbt.bulk.step_1' | t }}</li>
+      <li>{{ 'sbt.bulk.step_2' | t }}</li>
+      <li>{{ 'sbt.bulk.step_3' | t }}</li>
+    </ol>
+  </div>
+</div>
+
+{% schema %}
+{ "name": "SBT bulk orders", "settings": [], "presets": [{ "name": "SBT bulk orders" }] }
+{% endschema %}

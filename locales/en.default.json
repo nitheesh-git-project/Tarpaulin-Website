@@ -532,5 +532,96 @@
       "send_on": "YYYY-MM-DD",
       "send_on_label": "Send on (optional)"
     }
+  },
+  "sbt": {
+    "header": {
+      "name": "Sri Balaji Tarpaulins",
+      "family": "Family shop in Hassan, about 25 years",
+      "home": "Home",
+      "menu": "Menu",
+      "products": "Products",
+      "wholesale": "Wholesale",
+      "visit": "Visit us",
+      "find": "Search products",
+      "search": "Search",
+      "cart": "Cart",
+      "account": "My account",
+      "main_menu": "Main menu",
+      "language": "Language"
+    },
+    "actions": {
+      "call": "Call",
+      "whatsapp": "WhatsApp",
+      "quote": "Get wholesale quote",
+      "quote_short": "Get quote",
+      "quote_message": "Hello, I want a wholesale quote. Product: , Size: , Quantity: , PIN code: ",
+      "directions": "Get directions",
+      "buy": "See sizes and buy"
+    },
+    "home": {
+      "heading": "Tarpaulins, nets, ropes, plastic sheets and covers",
+      "subheading": "See the price, pay online, and we deliver across South India.",
+      "from_price": "From {{ price }}",
+      "everything": "Everything we sell",
+      "pay": "Pay by UPI or card",
+      "pay_detail": "Secure online payment",
+      "south": "Delivery in South India",
+      "south_detail": "Karnataka, Kerala, Tamil Nadu, Andhra Pradesh and Telangana",
+      "returns": "Wrong or damaged item?",
+      "returns_detail": "We replace it or refund you",
+      "open": "Open 7 days"
+    },
+    "products": {
+      "tarp": {
+        "name": "Tarpaulins",
+        "uses": "Black, yellow and blue, for lorry loads, crops and roofs"
+      },
+      "net": {
+        "name": "Shade nets",
+        "uses": "Green and black, for nurseries, vegetables and parking"
+      },
+      "rope": {
+        "name": "Ropes",
+        "uses": "Yellow and black, for tying loads and fixing covers"
+      },
+      "liner": {
+        "name": "Pond liners",
+        "uses": "Black and blue, thick tarpaulin for farm ponds"
+      },
+      "silage": {
+        "name": "Silage bags",
+        "uses": "For storing green cattle feed"
+      },
+      "car": {
+        "name": "Car covers",
+        "uses": "Military pattern or grey, for sun, dust and rain"
+      },
+      "ld": {
+        "name": "LD sheets",
+        "uses": "Plain plastic sheet for farm, building and packing"
+      },
+      "fence": {
+        "name": "Fence nets",
+        "uses": "Blue nylon rope net for goats, chicken and pigeons"
+      },
+      "nbag": {
+        "name": "Nursery bags",
+        "uses": "Black bags for seedlings and saplings, small to large"
+      }
+    },
+    "bulk": {
+      "heading": "Buying in bulk?",
+      "text": "Tell us what you need. We reply within 2 hours during shop hours.",
+      "step_1": "Tell us the product, size and quantity",
+      "step_2": "We send your price privately within 2 hours",
+      "step_3": "Confirm, pay and we dispatch"
+    },
+    "shop": {
+      "address": "National Complex, Basavanna Circle, B.M. Road, Hassan 573 201",
+      "address_short": "Basavanna Circle, Hassan",
+      "hours_week": "Monday to Saturday: 9 am to 8 pm",
+      "hours_sunday": "Sunday: 9 am to 3 pm",
+      "policies": "Delivery, returns, privacy and terms"
+    }
   }
 }

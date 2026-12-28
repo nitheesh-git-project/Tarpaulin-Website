@@ -1,0 +1,21 @@
+<div id="visit" class="sbt sbt-wrap sbt-visit">
+  {%- if section.settings.photo -%}
+    <div class="sbt-visit-photo">
+      {{ section.settings.photo | image_url: width: 1200 | image_tag: widths: '400,600,900,1200', sizes: '(max-width: 749px) 100vw, 640px', loading: 'lazy' }}
+    </div>
+  {%- endif -%}
+  <div class="sbt-visit-text">
+    <h2>{{ 'sbt.header.visit' | t }}</h2>
+    <p>{{ 'sbt.shop.address' | t }}</p>
+    <p>{{ 'sbt.shop.hours_week' | t }}<br>{{ 'sbt.shop.hours_sunday' | t }}</p>
+    <a class="sbt-btn sbt-btn-blue" href="https://www.google.com/maps/search/?api=1&query=National+Complex+Basavanna+Circle+BM+Road+Hassan+573201">{{ 'sbt.actions.directions' | t }}</a>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "SBT visit us",
+  "settings": [{ "type": "image_picker", "id": "photo", "label": "Shop photo" }],
+  "presets": [{ "name": "SBT visit us" }]
+}
+{% endschema %}
