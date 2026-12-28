@@ -1,0 +1,9 @@
+{%- comment -%} Google rating as stars only. Hidden until the real rating is set in theme settings. {%- endcomment -%}
+{%- if settings.sbt_google_rating > 0 and settings.sbt_maps_url != blank -%}
+  {%- assign fill = settings.sbt_google_rating | times: 20 -%}
+  <a class="sbt-stars" href="{{ settings.sbt_maps_url | escape }}">
+    <span class="sbt-stars-row" style="--fill: {{ fill }}%" aria-hidden="true"></span>
+    <span class="visually-hidden">{{ 'sbt.rating.stars' | t: rating: settings.sbt_google_rating }}</span>
+    <span>{{ 'sbt.rating.label' | t }}</span>
+  </a>
+{%- endif -%}

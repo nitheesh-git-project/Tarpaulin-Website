@@ -534,6 +534,10 @@
     }
   },
   "sbt": {
+    "rating": {
+      "label": "Customer rating on Google",
+      "stars": "{{ rating }} out of 5 stars"
+    },
     "social": {
       "follow": "Follow us"
     },

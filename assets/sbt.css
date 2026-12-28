@@ -46,6 +46,12 @@
 .sbt .sbt-social-names .sbt-face { background: #1565d8; }
 .sbt-follow { margin-top: 12px !important; font-weight: 700; }
 
+/* Google rating */
+.sbt .sbt-stars { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; min-height: 60px; margin-top: 16px; padding: 10px 20px; border-radius: 10px; background: var(--sbt-navy); color: #fff; font-size: 19px; font-weight: 700; line-height: 1.2; text-decoration: none; }
+.sbt .sbt-stars:hover { text-decoration: underline; text-underline-offset: 4px; }
+.sbt-stars-row { flex: none; width: 180px; height: 36px; background: linear-gradient(90deg, var(--sbt-yellow) var(--fill), #5a7196 var(--fill)); -webkit-mask: var(--sbt-star) 0 0 / 36px 36px repeat-x; mask: var(--sbt-star) 0 0 / 36px 36px repeat-x; --sbt-star: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 1.6l3.2 6.6 7.2 1-5.2 5.1 1.2 7.2-6.4-3.4-6.4 3.4 1.2-7.2L1.6 9.2l7.2-1z'/%3E%3C/svg%3E"); }
+.sbt-visit .sbt-stars { margin-top: 0; }
+
 /* homepage */
 .sbt-hero { padding-top: 30px; padding-bottom: 44px; }
 .sbt-hero-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 18px 40px; margin-bottom: 24px; }
