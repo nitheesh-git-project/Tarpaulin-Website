@@ -539,9 +539,6 @@
       "justdial": "Justdial rating",
       "stars": "{{ rating }} out of 5 stars"
     },
-    "social": {
-      "follow": "Follow us"
-    },
     "header": {
       "name": "Sri Balaji Tarpaulins",
       "family": "Family shop in Hassan, about 17 years",
@@ -621,11 +618,13 @@
       "heading": "Buying in bulk?",
       "text": "Tell us what you need. We reply within 2 hours during shop hours.",
       "step_1": "Tell us the product, size and quantity",
-      "step_2": "We send your price privately within 2 hours",
+      "step_2": "We send your price privately",
       "step_3": "Confirm, pay and we dispatch"
     },
     "shop": {
       "address": "National Complex, Basavanna Circle, B.M. Road, Hassan 573 201",
+      "address_title": "Address",
+      "contact_title": "Call or WhatsApp",
       "address_short": "Basavanna Circle, Hassan",
       "hours_week": "Monday to Saturday: 9 am to 8 pm",
       "hours_sunday": "Sunday: 9 am to 3 pm",

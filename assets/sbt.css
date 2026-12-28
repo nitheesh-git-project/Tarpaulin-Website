@@ -1,6 +1,6 @@
 /* Sri Balaji Tarpaulins: approved design "The product wall" */
 :root { --sbt-blue: #0b4da2; --sbt-navy: #0a2a54; --sbt-yellow: #ffc61a; --sbt-ink: #17263d; }
-.sbt { font-family: 'Noto Sans', 'Noto Sans Kannada', system-ui, sans-serif; font-size: 18px; line-height: 1.5; letter-spacing: normal; color: var(--sbt-ink); }
+.sbt { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans Kannada', 'Kannada Sangam MN', 'Nirmala UI', sans-serif; font-size: 18px; line-height: 1.5; letter-spacing: normal; color: var(--sbt-ink); }
 .sbt h1, .sbt h2, .sbt p, .sbt ul, .sbt ol { margin: 0; font-family: inherit; color: inherit; letter-spacing: normal; }
 .sbt ul, .sbt ol { padding: 0; list-style: none; }
 .sbt a:focus-visible, .sbt button:focus-visible, .sbt input:focus-visible, .sbt summary:focus-visible { outline: 3px solid #ff7a00; outline-offset: 2px; box-shadow: none; }
@@ -41,10 +41,6 @@
 .sbt-social svg { width: 24px; height: 24px; flex: none; }
 .sbt-strip .sbt-social { flex: none; flex-wrap: nowrap; gap: 6px; }
 .sbt .sbt-social a { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-width: 44px; min-height: 44px; padding: 0; text-decoration: none; }
-.sbt .sbt-social-names a { min-height: 52px; padding: 0 20px; border-radius: 8px; color: #fff; font-size: 18px; font-weight: 700; }
-.sbt .sbt-social-names .sbt-insta { background: #c13584; }
-.sbt .sbt-social-names .sbt-face { background: #1565d8; }
-.sbt-follow { margin-top: 12px !important; font-weight: 700; }
 
 /* Google and Justdial ratings: one slim line */
 .sbt-ratings { display: inline-flex; margin-top: 16px; border: 1.5px solid #b9c9df; border-left: 5px solid var(--sbt-yellow); border-radius: 8px; background: #fff; }
@@ -75,7 +71,7 @@
 .sbt-tile:hover strong, .sbt-card:hover .sbt-card-name { text-decoration: underline; text-underline-offset: 4px; }
 
 .sbt-band { background: var(--sbt-blue); color: #fff; }
-.sbt .sbt-band ul { display: flex; flex-wrap: wrap; gap: 22px 32px; padding-top: 30px; padding-bottom: 32px; }
+.sbt .sbt-band ul { margin: 0 auto; display: flex; flex-wrap: wrap; gap: 22px 32px; padding: 30px max(16px, 3vw) 32px; }
 .sbt-band li { flex: 1 1 220px; border-left: 5px solid var(--sbt-yellow); padding-left: 14px; }
 .sbt-band strong { display: block; font-size: 20px; line-height: 1.25; }
 .sbt-band span { display: block; font-size: 17px; line-height: 1.4; margin-top: 3px; }
@@ -93,27 +89,42 @@
 .sbt-card-text .sbt-btn { margin-top: 10px; font-size: 18px; }
 
 .sbt-bulk { background: var(--sbt-yellow); }
-.sbt-bulk .sbt-wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 30px 60px; padding-top: 52px; padding-bottom: 56px; }
-.sbt-bulk .sbt-wrap > div:first-child { flex: 1 1 320px; display: flex; flex-direction: column; align-items: flex-start; gap: 16px; }
-.sbt-bulk p { font-size: 20px; }
+.sbt-bulk .sbt-wrap { padding-top: 48px; padding-bottom: 52px; }
+.sbt-bulk-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 40px; }
+.sbt-bulk-head p { margin-top: 10px; font-size: 20px; }
 .sbt-buttons { display: flex; flex-wrap: wrap; gap: 12px; }
-.sbt .sbt-bulk ol { flex: 1.1 1 320px; display: flex; flex-direction: column; gap: 16px; counter-reset: step; }
-.sbt-bulk li { display: flex; align-items: center; gap: 14px; font-size: 20px; line-height: 1.35; counter-increment: step; }
-.sbt-bulk li::before { content: counter(step); flex: none; display: flex; align-items: center; justify-content: center; width: 38px; height: 38px; border-radius: 50%; background: var(--sbt-navy); color: #fff; font-weight: 800; }
+.sbt-bulk ol { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 28px; counter-reset: step; }
+.sbt-bulk li { display: flex; align-items: center; gap: 14px; padding: 18px 20px; border-radius: 8px; background: #fff; font-size: 19px; font-weight: 600; line-height: 1.35; counter-increment: step; }
+.sbt-bulk li::before { content: counter(step); flex: none; width: 38px; border-radius: 50%; background: var(--sbt-navy); color: #fff; font-weight: 700; line-height: 38px; text-align: center; }
 
-.sbt-visit { display: flex; flex-wrap: wrap; align-items: center; gap: 36px; padding-top: 56px; padding-bottom: 60px; }
-.sbt-visit-photo { flex: 1.2 1 320px; }
-.sbt-visit-photo img { display: block; width: 100%; height: auto; border-radius: 6px; }
-.sbt-visit-text { flex: 1 1 300px; display: flex; flex-direction: column; align-items: flex-start; gap: 12px; font-size: 19px; }
+.sbt-visit { padding-top: 52px; padding-bottom: 56px; scroll-margin-top: 16px; }
+.sbt-visit-row { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 22px; }
+.sbt-visit-photo { flex: 1 1 320px; }
+.sbt-visit-photo img { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 8px; }
+.sbt-visit-cards { flex: 1 1 320px; display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; }
+.sbt-visit-cards li { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; padding: 20px 22px 22px; border: 1.5px solid #b9c9df; border-radius: 8px; font-size: 18px; }
+.sbt-visit-cards strong { font-size: 20px; line-height: 1.3; }
+.sbt-visit-cards p a { color: var(--sbt-blue); font-size: 22px; font-weight: 700; }
+.sbt-visit-cards .sbt-btn { margin-top: auto; min-height: 50px; font-size: 18px; }
 
 .sbt-footer { background: var(--sbt-navy); color: #fff; }
-.sbt-footer .sbt-wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 14px 48px; padding-top: 36px; padding-bottom: 36px; font-size: 17px; }
+.sbt-footer .sbt-wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 40px; padding-top: 28px; padding-bottom: 28px; font-size: 17px; }
 .sbt-footer strong { font-size: 20px; }
 .sbt-footer a { color: #fff; }
 .sbt-footer nav { flex: 1 1 100%; display: flex; flex-wrap: wrap; gap: 8px 24px; }
 .sbt-bar { display: none; }
 
 @media screen and (max-width: 749px) {
+  .sbt-bulk .sbt-wrap { padding-top: 36px; padding-bottom: 40px; }
+  .sbt-buttons { flex: 1 1 100%; }
+  .sbt-buttons .sbt-btn { flex: 1 1 auto; padding: 6px 16px; }
+  .sbt-bulk ol { grid-template-columns: minmax(0, 1fr); gap: 10px; margin-top: 22px; }
+  .sbt-bulk li { padding: 12px 16px; font-size: 18px; }
+  .sbt-visit { padding-top: 36px; padding-bottom: 36px; }
+  .sbt-visit-cards { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .sbt-visit-cards li { padding: 16px 18px 18px; }
+  .sbt-footer .sbt-wrap { flex-direction: column; align-items: flex-start; }
+  .sbt-footer .sbt-social { margin-left: -10px; }
   .sbt .sbt-ratings a { gap: 7px; padding: 0 11px; }
   .sbt-stars-row { width: 90px; height: 18px; }
   .sbt-desk { display: none !important; }

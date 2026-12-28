@@ -1,20 +1,29 @@
 <div id="visit" class="sbt sbt-wrap sbt-visit">
-  {%- if section.settings.photo -%}
-    <div class="sbt-visit-photo">
-      {{ section.settings.photo | image_url: width: 1200 | image_tag: widths: '400,600,900,1200', sizes: '(max-width: 749px) 100vw, 640px', loading: 'lazy' }}
-    </div>
-  {%- endif -%}
-  <div class="sbt-visit-text">
-    <h2>{{ 'sbt.header.visit' | t }}</h2>
-    <p>{{ 'sbt.shop.address' | t }}</p>
-    <p>{{ 'sbt.shop.hours_week' | t }}<br>{{ 'sbt.shop.hours_sunday' | t }}</p>
-    {%- if settings.sbt_maps_url != blank -%}
-      <a class="sbt-btn sbt-btn-blue" href="{{ settings.sbt_maps_url | escape }}">{{ 'sbt.actions.directions' | t }}</a>
+  <h2>{{ 'sbt.header.visit' | t }}</h2>
+  <div class="sbt-visit-row">
+    {%- if section.settings.photo -%}
+      <div class="sbt-visit-photo">
+        {{ section.settings.photo | image_url: width: 1200 | image_tag: widths: '400,600,900,1200', sizes: '(max-width: 749px) 100vw, 640px', loading: 'lazy' }}
+      </div>
     {%- endif -%}
-    {%- if settings.social_instagram_link != blank or settings.social_facebook_link != blank -%}
-      <p class="sbt-follow">{{ 'sbt.social.follow' | t }}</p>
-      {% render 'sbt-social', names: true %}
-    {%- endif -%}
+    <ul class="sbt-visit-cards">
+      <li>
+        <strong>{{ 'sbt.shop.address_title' | t }}</strong>
+        <p>{{ 'sbt.shop.address' | t }}</p>
+        {%- if settings.sbt_maps_url != blank -%}
+          <a class="sbt-btn sbt-btn-blue" href="{{ settings.sbt_maps_url | escape }}">{{ 'sbt.actions.directions' | t }}</a>
+        {%- endif -%}
+      </li>
+      <li>
+        <strong>{{ 'sbt.home.open' | t }}</strong>
+        <p>{{ 'sbt.shop.hours_week' | t }}<br>{{ 'sbt.shop.hours_sunday' | t }}</p>
+      </li>
+      <li>
+        <strong>{{ 'sbt.shop.contact_title' | t }}</strong>
+        <p><a href="tel:{{ settings.sbt_phone | remove: ' ' }}">{{ settings.sbt_phone }}</a></p>
+        <a class="sbt-btn sbt-btn-blue" href="https://wa.me/{{ settings.sbt_whatsapp }}">{{ 'sbt.actions.whatsapp' | t }}</a>
+      </li>
+    </ul>
   </div>
 </div>
 
