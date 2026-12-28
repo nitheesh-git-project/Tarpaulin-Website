@@ -2,7 +2,11 @@
 <footer class="sbt sbt-footer">
   <div class="sbt-wrap">
     <strong>{{ 'sbt.header.name' | t }}</strong>
-    <span>{{ 'sbt.shop.address' | t }}</span>
+    {%- if settings.sbt_maps_url != blank -%}
+      <a href="{{ settings.sbt_maps_url | escape }}">{{ 'sbt.shop.address' | t }}</a>
+    {%- else -%}
+      <span>{{ 'sbt.shop.address' | t }}</span>
+    {%- endif -%}
     <a href="tel:{{ settings.sbt_phone | remove: ' ' }}">{{ settings.sbt_phone }}</a>
     {% render 'sbt-social', names: true %}
     {%- if section.settings.menu.links.size > 0 or shop.policies.size > 0 -%}

@@ -8,7 +8,9 @@
     <h2>{{ 'sbt.header.visit' | t }}</h2>
     <p>{{ 'sbt.shop.address' | t }}</p>
     <p>{{ 'sbt.shop.hours_week' | t }}<br>{{ 'sbt.shop.hours_sunday' | t }}</p>
-    <a class="sbt-btn sbt-btn-blue" href="https://www.google.com/maps/search/?api=1&query=National+Complex+Basavanna+Circle+BM+Road+Hassan+573201">{{ 'sbt.actions.directions' | t }}</a>
+    {%- if settings.sbt_maps_url != blank -%}
+      <a class="sbt-btn sbt-btn-blue" href="{{ settings.sbt_maps_url | escape }}">{{ 'sbt.actions.directions' | t }}</a>
+    {%- endif -%}
     {%- if settings.social_instagram_link != blank or settings.social_facebook_link != blank -%}
       <p class="sbt-follow">{{ 'sbt.social.follow' | t }}</p>
       {% render 'sbt-social', names: true %}
