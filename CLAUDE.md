@@ -24,7 +24,7 @@ Shopify store for a family shop. Follow this file in every phase.
 - Address: National Complex, Basavanna Circle, B.M. Road, Hassan - 573 201
 - Google Maps listing: https://share.google/KFSidjjzxJkGz2AIH
 - Justdial listing: https://www.justdial.com/Hassan/Sri-Balaji-Tarpaulins-Near-Basava-Circle-Bm-Road/9999P8172-8172-180212113731-Y2D4_BZDET (4.9 stars in search results on 28 December 2026). The owner wants ratings shown as stars only, no numbers, highlighted
-- Google rating: MISSING
+- Google rating: MISSING. Ratings show once, in one slim line near the top of the homepage, with the Google and Justdial logos
 - Store: SBTHassan, `sz7vup-ey.myshopify.com` (created 23 December 2026). It is separate from the owner's other store, which must not be changed for this project.
 - Brand colours: blue `#0B4DA2` and yellow `#FFC61A`, as used in the logo
 - Logo: `docs/brand/sbt-logo.png`, approved by the owner on 26 December 2026. Use it on the website and social pages
