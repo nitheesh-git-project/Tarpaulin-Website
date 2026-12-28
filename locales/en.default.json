@@ -534,6 +534,9 @@
     }
   },
   "sbt": {
+    "social": {
+      "follow": "Follow us"
+    },
     "header": {
       "name": "Sri Balaji Tarpaulins",
       "family": "Family shop in Hassan, about 25 years",

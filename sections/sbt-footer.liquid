@@ -4,6 +4,7 @@
     <strong>{{ 'sbt.header.name' | t }}</strong>
     <span>{{ 'sbt.shop.address' | t }}</span>
     <a href="tel:{{ settings.sbt_phone | remove: ' ' }}">{{ settings.sbt_phone }}</a>
+    {% render 'sbt-social', names: true %}
     {%- if section.settings.menu.links.size > 0 or shop.policies.size > 0 -%}
       <nav aria-label="{{ 'sbt.shop.policies' | t }}">
         {%- for link in section.settings.menu.links -%}

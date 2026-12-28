@@ -1,0 +1,17 @@
+{%- comment -%} Facebook and Instagram links. Pass names: true to show the words. {%- endcomment -%}
+{%- if settings.social_instagram_link != blank or settings.social_facebook_link != blank -%}
+  <span class="sbt-social{% if names %} sbt-social-names{% endif %}">
+    {%- if settings.social_instagram_link != blank -%}
+      <a class="sbt-insta" href="{{ settings.social_instagram_link }}" target="_blank" rel="noopener" aria-label="Instagram">
+        {{- 'icon-instagram.svg' | inline_asset_content -}}
+        {%- if names -%}<span>Instagram</span>{%- endif -%}
+      </a>
+    {%- endif -%}
+    {%- if settings.social_facebook_link != blank -%}
+      <a class="sbt-face" href="{{ settings.social_facebook_link }}" target="_blank" rel="noopener" aria-label="Facebook">
+        {{- 'icon-facebook.svg' | inline_asset_content -}}
+        {%- if names -%}<span>Facebook</span>{%- endif -%}
+      </a>
+    {%- endif -%}
+  </span>
+{%- endif -%}
