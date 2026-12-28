@@ -90,7 +90,8 @@
       "policies": "ಡೆಲಿವರಿ, ವಾಪಸಾತಿ, ಗೌಪ್ಯತೆ ಮತ್ತು ನಿಯಮಗಳು"
     },
     "rating": {
-      "label": "Google ನಲ್ಲಿ ಗ್ರಾಹಕರ ರೇಟಿಂಗ್",
+      "google": "Google ರೇಟಿಂಗ್",
+      "justdial": "Justdial ರೇಟಿಂಗ್",
       "stars": "5 ರಲ್ಲಿ {{ rating }} ಸ್ಟಾರ್"
     },
     "social": {

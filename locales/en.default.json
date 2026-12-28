@@ -535,7 +535,8 @@
   },
   "sbt": {
     "rating": {
-      "label": "Customer rating on Google",
+      "google": "Google rating",
+      "justdial": "Justdial rating",
       "stars": "{{ rating }} out of 5 stars"
     },
     "social": {

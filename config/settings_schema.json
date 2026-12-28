@@ -1474,6 +1474,8 @@
       { "type": "text", "id": "sbt_whatsapp", "label": "WhatsApp number, digits only with 91", "default": "919686921295" },
       { "type": "text", "id": "sbt_maps_url", "label": "Google Maps link of the shop", "default": "https://share.google/KFSidjjzxJkGz2AIH" },
       { "type": "range", "id": "sbt_google_rating", "min": 0, "max": 5, "step": 0.1, "label": "Google rating shown as stars", "info": "Use the exact rating on Google. 0 hides the stars.", "default": 0 },
+      { "type": "text", "id": "sbt_justdial_url", "label": "Justdial link of the shop", "default": "https://www.justdial.com/Hassan/Sri-Balaji-Tarpaulins-Near-Basava-Circle-Bm-Road/9999P8172-8172-180212113731-Y2D4_BZDET" },
+      { "type": "range", "id": "sbt_justdial_rating", "min": 0, "max": 5, "step": 0.1, "label": "Justdial rating shown as stars", "info": "Use the exact rating on Justdial. 0 hides the stars.", "default": 0 },
       { "type": "url", "id": "sbt_quote_url", "label": "Wholesale quote page (empty opens WhatsApp)" }
     ]
   }
